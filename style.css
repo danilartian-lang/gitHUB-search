@@ -1,0 +1,81 @@
+@font-face {
+  font-family: Roboto;
+  src: url("./Roboto-Regular.woff2") format("woff2");
+  font-weight: 400;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: Roboto, sans-serif;
+}
+
+.container {
+  width: 661px;
+  height: 763px;
+  background-color: #c4c4c4;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  padding: 62px;
+}
+
+.search-input {
+  width: 500px;
+  height: 51px;
+  font-family: Roboto, sans-serif;
+  font-size: 48px;
+  padding-left: 13px;
+  background-color: #ffffff;
+  border: none;
+}
+
+.autocomplete li {
+  width: 500px;
+  background-color: #e3e3e3;
+  font-family: Roboto, sans-serif;
+  font-size: 30px;
+  padding-left: 13px;
+  border: 2px solid black;
+}
+
+.autocomplete li:hover {
+  background-color: #65cdf9;
+}
+
+.repository-list {
+  margin-top: 45px;
+}
+
+.repository-list li {
+  background-color: #e27beb;
+  white-space: pre-line;
+  font-family: Roboto, sans-serif;
+  font-size: 24px;
+  border: 2px solid black;
+  width: 500px;
+  padding-left: 13px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.repository-list button {
+  background-color: #e27beb;
+  border: none;
+  color: rgb(188, 0, 0);
+  font-size: 70px;
+  padding-right: 13px;
+}
+ul li::marker {
+  content: none;
+}
