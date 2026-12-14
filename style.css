@@ -21,7 +21,7 @@ body {
 
 .container {
   width: 661px;
-  height: 763px;
+  height: 100%;
   background-color: #c4c4c4;
   display: flex;
   justify-content: flex-start;
@@ -78,4 +78,8 @@ body {
 }
 ul li::marker {
   content: none;
+}
+
+p {
+  font-size: 24px;
 }
